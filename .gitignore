@@ -1,0 +1,4 @@
+/go-uptime
+/dist/
+*.test
+*.out
